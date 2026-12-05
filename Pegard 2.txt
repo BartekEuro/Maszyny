@@ -41,4 +41,5 @@ AKCJE:
 1. 16.05.2026 krańcówki mechaniczne ustawione Y 
 2. 27.05.2026 krańcówki programowe Y ustawione na +760, -1010, baza Y=0, włączony warunek bazowania /Zbigniew Rajda/ dokładoność zatrzymania Y=0.01, błąd konturu 0.5 
 3. 10.08.2026 zamontowano wentylator wyciągowy na szafie sterowniczej /135x135 kratka, 230v, podłączony do klimatyzacji/ 
+4. 05.12.2026 wymieniono uszczelkę pod przyciskami i wkładki mikrostyków z przycisków + i - . Elementy podebrane z klawiatury Huron (6FC5103-0AD03-0AA0) 
 
