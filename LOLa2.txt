@@ -44,5 +44,6 @@ AKCJE:
 2. 27.04.2026 Wymiana podłogi i pleksi w kabinie operatora 
 3. 01.07.2026 Nowy silnik oś Y. Błąd: brak kontroli Y. Ułożenie faz od dławika: 1,3,2. 
 4. 28.11.2026 nowy naświetlacz 24V
+5. 22.12.2026 nowe elektro-sprzęgło wymiany narzędzia EK 5 DBZS 24V/42W, fi zewnętrzne 114, fi wewnętrzne 55, świeca M18x1.5
 
 
